@@ -1,5 +1,16 @@
 # 🚀 Wassim LaCorchy - Top-1% Portfolio
 
+## Temporary maintenance page
+
+`npm run build` currently publishes only the “Updating” page from
+`maintenance/index.html`. Old page and asset URLs show the same message through
+GitHub Pages' custom 404 page. The portfolio source is preserved, and `npm run dev`
+still runs the portfolio locally.
+
+To restore the portfolio, change the `build` script in `package.json` back to
+`contentlayer2 build && next build` and push the change. `npm run build:portfolio`
+can be used to check the full portfolio build before restoring it.
+
 A production-ready Next.js 14 portfolio featuring native CSS animations, View Transitions API, and precision GSAP sequences for signature motion design. Built for performance with Core Web Vitals in mind.
 
 ## 🎯 Performance Metrics
